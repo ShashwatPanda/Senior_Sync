@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" width="320" height="240">
+  <rect width="320" height="240" fill="#FFFFFF"/>
+  <!-- Senior torso & head -->
+  <path d="M75 220 C75 162 115 144 160 144 C205 144 245 162 245 220" fill="#FEE2E2" stroke="#0D3B66" stroke-width="3"/>
+  <circle cx="160" cy="96" r="38" fill="#F4C7A1" stroke="#0D3B66" stroke-width="3"/>
+  <path d="M122 88 C122 60 198 60 198 88 C188 72 132 72 122 88 Z" fill="#CBD5E1" stroke="#0D3B66" stroke-width="2.5"/>
+  <circle cx="147" cy="98" r="3" fill="#0D3B66"/>
+  <circle cx="173" cy="98" r="3" fill="#0D3B66"/>
+  <path d="M150 116 Q160 110 170 116" stroke="#0D3B66" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+  <!-- Clenched fist over center of chest -->
+  <rect x="140" y="166" width="38" height="34" rx="12" fill="#F4C7A1" stroke="#0D3B66" stroke-width="3"/>
+  <path d="M148 176 L170 176 M148 186 L170 186" stroke="#0D3B66" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- Urgent pulse rings around chest -->
+  <circle cx="159" cy="183" r="28" stroke="#B91C1C" stroke-width="2.5" stroke-dasharray="6 4" fill="none"/>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" width="320" height="240">
+  <rect width="320" height="240" fill="#FFFFFF"/>
+  <!-- Senior torso & head -->
+  <path d="M80 218 C80 168 118 154 155 154 C192 154 230 168 230 218" fill="#FEF3C7" stroke="#0D3B66" stroke-width="3"/>
+  <circle cx="155" cy="108" r="40" fill="#F4C7A1" stroke="#0D3B66" stroke-width="3"/>
+  <path d="M115 100 C115 70 195 70 195 100 C185 82 125 82 115 100 Z" fill="#CBD5E1" stroke="#0D3B66" stroke-width="2.5"/>
+  <path d="M138 112 Q143 108 148 112 M162 112 Q167 108 172 112" stroke="#0D3B66" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+  <path d="M148 128 Q155 123 162 128" stroke="#0D3B66" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+  <!-- Back of hand placed on forehead -->
+  <path d="M136 74 L196 66 C206 65 212 76 204 84 L144 92 C134 93 130 76 136 74 Z" fill="#F4C7A1" stroke="#0D3B66" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Fever heat waves -->
+  <path d="M140 46 Q145 36 140 28 M158 44 Q163 34 158 26 M176 46 Q181 36 176 28" stroke="#B91C1C" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+</svg>

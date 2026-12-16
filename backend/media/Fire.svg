@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" width="320" height="240">
+  <rect width="320" height="240" fill="#FFFFFF"/>
+  <!-- Left open hand wiggling upward -->
+  <g transform="translate(62, 70)">
+    <path d="M30 105 L30 70 L20 35 C18 28 26 26 29 33 L38 62 L40 24 C40 17 48 17 48 24 L49 60 L56 26 C57 19 65 21 64 28 L60 62 L70 36 C73 30 80 33 77 40 L67 74 L67 105 Z" fill="#F4C7A1" stroke="#0D3B66" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M12 48 Q6 36 14 24" stroke="#B91C1C" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+    <path d="M84 48 Q90 36 82 24" stroke="#B91C1C" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+  </g>
+  <!-- Right open hand wiggling upward -->
+  <g transform="translate(158, 70)">
+    <path d="M30 105 L30 70 L20 35 C18 28 26 26 29 33 L38 62 L40 24 C40 17 48 17 48 24 L49 60 L56 26 C57 19 65 21 64 28 L60 62 L70 36 C73 30 80 33 77 40 L67 74 L67 105 Z" fill="#F4C7A1" stroke="#0D3B66" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M12 48 Q6 36 14 24" stroke="#B91C1C" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+    <path d="M84 48 Q90 36 82 24" stroke="#B91C1C" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+  </g>
+  <!-- Upward flame arrows -->
+  <path d="M160 55 L160 22 M160 22 L151 32 M160 22 L169 32" stroke="#D97706" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+</svg>

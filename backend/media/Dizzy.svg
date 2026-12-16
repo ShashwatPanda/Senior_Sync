@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" width="320" height="240">
+  <rect width="320" height="240" fill="#FFFFFF"/>
+  <!-- Senior head & shoulders -->
+  <path d="M85 215 C85 168 120 155 155 155 C190 155 225 168 225 215" fill="#E1EBF5" stroke="#0D3B66" stroke-width="3"/>
+  <circle cx="155" cy="110" r="40" fill="#F4C7A1" stroke="#0D3B66" stroke-width="3"/>
+  <path d="M115 102 C115 72 195 72 195 102 C185 84 125 84 115 102 Z" fill="#CBD5E1" stroke="#0D3B66" stroke-width="2.5"/>
+  <!-- Eyes & expression -->
+  <circle cx="142" cy="112" r="3" fill="#0D3B66"/>
+  <circle cx="168" cy="112" r="3" fill="#0D3B66"/>
+  <path d="M147 129 Q155 124 163 129" stroke="#0D3B66" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+  <!-- Curved hand in front of forehead -->
+  <path d="M185 86 C202 72 222 86 218 106 C214 122 198 126 190 116" fill="#F4C7A1" stroke="#0D3B66" stroke-width="3" stroke-linecap="round"/>
+  <!-- Circular motion arrow -->
+  <path d="M128 52 A38 18 0 1 1 182 58" stroke="#D97706" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <path d="M174 52 L184 59 L177 67" stroke="#D97706" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
