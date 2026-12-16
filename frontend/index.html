@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>👵</text></svg>" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="light" />
+    <meta name="supported-color-schemes" content="light" />
+    <title>SeniorSync - AI Senior Inclusion & Health Platform</title>
+
+    <!-- Google Fonts for Ultra-Professional Aesthetics -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Bootstrap 5 CSS & FontAwesome -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['"Plus Jakarta Sans"', 'system-ui', '-apple-system', 'sans-serif'],
+              display: ['"Plus Jakarta Sans"', 'system-ui', '-apple-system', 'sans-serif'],
+              serif: ['"Plus Jakarta Sans"', 'system-ui', '-apple-system', 'sans-serif'],
+            },
+            colors: {
+              // Warm Beige & White Palette
+              warmBeige: {
+                DEFAULT: '#F7F4EE',
+                50: '#FCFAF7',
+                100: '#F7F4EE',
+                200: '#EDE7DC',
+                300: '#E0D6C5',
+              },
+              creamWhite: '#FAF8F5',
+              pureWhite: '#FFFFFF',
+              charcoal: {
+                DEFAULT: '#1A1A1A',
+                light: '#2D3748',
+                muted: '#4A5568',
+              },
+              deepNavy: {
+                DEFAULT: '#0D3B66',
+                50: '#F0F5FA',
+                100: '#E1EBF5',
+                200: '#BAD0E6',
+                600: '#14528C',
+                700: '#104473',
+                800: '#0B2F52',
+                900: '#0D3B66',
+                950: '#061D33',
+              },
+              warmAmber: {
+                DEFAULT: '#D97706',
+                50: '#FFFBEB',
+                100: '#FEF3C7',
+                200: '#FDE68A',
+                300: '#FCD34D',
+                400: '#F59E0B',
+                500: '#D97706',
+                600: '#B45309',
+                700: '#92400E',
+                800: '#78350F',
+                900: '#451A03',
+              },
+            },
+            animation: {
+              'fadeIn': 'fadeIn 0.3s ease-in-out forwards',
+              'slideUp': 'slideUp 0.4s ease-out forwards',
+            },
+            keyframes: {
+              fadeIn: {
+                '0%': { opacity: '0' },
+                '100%': { opacity: '1' },
+              },
+              slideUp: {
+                '0%': { opacity: '0', transform: 'translateY(12px)' },
+                '100%': { opacity: '1', transform: 'translateY(0)' },
+              },
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      html, body, #root {
+        color-scheme: light !important;
+        background-color: #F9F8F3 !important;
+        color: #1A1A1A !important;
+        min-height: 100vh;
+      }
+      /* Custom smooth scrollbar */
+      ::-webkit-scrollbar {
+        width: 8px;
+      }
+      ::-webkit-scrollbar-track {
+        background: #F3EFE6;
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #CBD5E1;
+        border-radius: 9999px;
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: #94A3B8;
+      }
+    </style>
+  </head>
+  <body class="bg-[#F9F8F3] text-[#1A1A1A] font-sans antialiased min-h-screen selection:bg-[#D97706]/25 selection:text-[#1A1A1A]">
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

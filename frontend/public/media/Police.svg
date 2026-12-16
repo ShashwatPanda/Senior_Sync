@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" width="320" height="240">
+  <rect width="320" height="240" fill="#FFFFFF"/>
+  <!-- Senior torso & head -->
+  <path d="M75 220 C75 164 115 148 160 148 C205 148 245 164 245 220" fill="#E1EBF5" stroke="#0D3B66" stroke-width="3"/>
+  <circle cx="160" cy="98" r="36" fill="#F4C7A1" stroke="#0D3B66" stroke-width="3"/>
+  <path d="M124 90 C124 62 196 62 196 90 C186 74 134 74 124 90 Z" fill="#CBD5E1" stroke="#0D3B66" stroke-width="2.5"/>
+  <!-- Badge outline on upper left chest -->
+  <polygon points="192,165 204,170 202,186 192,193 182,186 180,170" fill="#FEF3C7" stroke="#D97706" stroke-width="2.5"/>
+  <!-- C-shaped hand tapping upper left chest -->
+  <path d="M168 170 C176 155 204 155 210 170" fill="none" stroke="#F4C7A1" stroke-width="11" stroke-linecap="round"/>
+  <path d="M168 170 C176 155 204 155 210 170" fill="none" stroke="#0D3B66" stroke-width="3" stroke-linecap="round"/>
+  <path d="M174 192 C182 204 202 204 208 192" fill="none" stroke="#D97706" stroke-width="3" stroke-dasharray="4 3" stroke-linecap="round"/>
+</svg>

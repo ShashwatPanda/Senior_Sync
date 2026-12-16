@@ -1,0 +1,228 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  font-family: 'Poppins', 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif !important;
+}
+
+html, body, #root {
+  color-scheme: light !important;
+  font-family: 'Poppins', 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif !important;
+  -webkit-font-smoothing: antialiased;
+  background-color: #F9F8F3 !important;
+  color: #1A1A1A !important;
+}
+
+/* Accessible focus ring outline for senior visibility with warm amber (#D97706) */
+button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible {
+  outline: 3px solid #D97706;
+  outline-offset: 2px;
+}
+
+/* ========================================================
+   SeniorSync Full-Page Auth Theme
+   ======================================================== */
+:root {
+  --brand-bg: #9499a3;
+  --brand-yellow: #fdd959;
+  --brand-yellow-hover: #f5cf4a;
+}
+
+/* Main Container - Full Page */
+.auth-container {
+  background: linear-gradient(135deg, #ffffff 0%, #faebcc 100%);
+  border-radius: 0;
+  box-shadow: none;
+  max-width: 100%;
+  width: 100%;
+  min-height: 100vh;
+}
+
+.form-section {
+  padding: 3rem 2.5rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 100vh;
+}
+
+/* Branding */
+.brand-badge {
+  border: 1px solid #adb5bd;
+  border-radius: 50rem;
+  padding: 0.375rem 1.25rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #495057;
+  display: inline-block;
+}
+
+/* Form Inputs */
+.form-control-custom {
+  background-color: rgba(244, 244, 244, 0.8);
+  border: 1px solid transparent;
+  border-radius: 50rem;
+  padding: 0.875rem 1.5rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  width: 100%;
+  outline: none;
+}
+
+.form-control-custom:focus {
+  background-color: #ffffff;
+  border-color: #dee2e6;
+  box-shadow: none;
+}
+
+.form-control-custom::placeholder {
+  color: #495057;
+}
+
+/* Buttons */
+.btn-primary-custom {
+  background-color: var(--brand-yellow);
+  color: #212529;
+  font-weight: 500;
+  border-radius: 50rem;
+  padding: 0.875rem;
+  border: none;
+  width: 100%;
+  transition: all 0.2s;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+.btn-primary-custom:hover {
+  background-color: var(--brand-yellow-hover);
+}
+
+.btn-social {
+  border: 1px solid #dee2e6;
+  border-radius: 50rem;
+  padding: 0.625rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #495057;
+  background: transparent;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  width: 100%;
+  transition: background-color 0.2s;
+  cursor: pointer;
+}
+
+.btn-social:hover {
+  background-color: #ffffff;
+}
+
+/* Image Section & Widgets */
+.image-section {
+  border-radius: 32px;
+  overflow: hidden;
+  position: relative;
+  height: 100%;
+  min-height: 650px;
+  box-shadow: inset 0 0 20px rgba(0,0,0,0.1);
+}
+
+.image-section img.bg-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.close-btn {
+  position: absolute;
+  top: 1.5rem;
+  right: 1.5rem;
+  width: 40px;
+  height: 40px;
+  background: rgba(255, 255, 255, 0.9);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  z-index: 20;
+  transition: transform 0.2s;
+  cursor: pointer;
+}
+
+.close-btn:hover {
+  transform: scale(1.05);
+  background: #fff;
+}
+
+/* Glassmorphism Panel */
+.glass-panel {
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.diagonal-stripes {
+  background-image: repeating-linear-gradient(45deg, rgba(255, 255, 255, 0.2) 0, rgba(255, 255, 255, 0.2) 2px, transparent 2px, transparent 8px);
+}
+
+/* Specific Widgets */
+.widget-medication {
+  position: absolute;
+  top: 3rem;
+  left: 2.5rem;
+  background-color: var(--brand-yellow);
+  border-radius: 12px;
+  padding: 0.75rem 1.25rem;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+  z-index: 10;
+  min-width: 220px;
+}
+
+.widget-calendar {
+  position: absolute;
+  bottom: 8rem;
+  right: 2.5rem;
+  width: 320px;
+  border-radius: 16px;
+  padding: 1.25rem;
+  color: white;
+  z-index: 10;
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+  overflow: hidden;
+}
+
+.widget-appointment {
+  position: absolute;
+  bottom: 3rem;
+  left: 2.5rem;
+  background-color: #ffffff;
+  border-radius: 16px;
+  padding: 1rem;
+  box-shadow: 0 15px 40px -10px rgba(0, 0, 0, 0.2);
+  z-index: 10;
+  min-width: 240px;
+}
+
+a.link-custom, button.link-custom {
+  color: #212529;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  font-weight: 500;
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+}
+
+a.link-custom:hover, button.link-custom:hover {
+  color: #000;
+}
